@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olimpo Perfumes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Olimpo Perfumes</div>
+        <nav>
+            <ul>
+                <li data-link="home" class="active">Home</li>
+                <li data-link="produtos">Produtos</li>
+                <li data-link="contato">Contato</li>
+            </ul>
+        </nav>
+        <div class="impactante">A melhor loja de perfumes do estado</div>
+    </header>
+
+    <!-- ===== HERO / CARROSSEL ===== -->
+    <main class="container" id="home">
+        <div class="list">
+            <div class="item active">
+                <img class="product-img" src="logo1.png" alt="YSL Myself">
+                <div class="content">
+                    <h4 class="product-tag">Mais Vendido</h4>
+                    <p class="product-name">YSL Myself</p>
+                    <p class="impactant">"Mais do que um perfume, uma assinatura."</p>
+                    <p class="product-description">Criado para homens que não seguem padrões, mas os redefinem, o Myself
+                        traduz confiança, estilo e atitude em cada borrifada. É o tipo de fragrância que entra antes de
+                        você… e fica mesmo depois que você sai.</p>
+                    <button class="btn" data-product="YSL Myself">Saiba Mais</button>
+                </div>
+            </div>
+            <div class="item">
+                <img class="product-img" src="logo2.png" alt="Asad Bourbon">
+                <div class="content">
+                    <h4 class="product-tag">Explosão de aromas</h4>
+                    <p class="product-name">Asad Bourbon</p>
+                    <p class="impactant">"Intenso, marcante e irresistivelmente viciante."</p>
+                    <p class="product-description">É o perfume ideal para quem quer se destacar sem dizer uma palavra —
+                        forte, elegante e com presença de sobra. Cada borrifada deixa um rastro sedutor, daqueles que
+                        ficam na memória.</p>
+                    <button class="btn" data-product="Asad Bourbon">Saiba Mais</button>
+                </div>
+            </div>
+            <div class="item">
+                <img class="product-img" src="logo3.png" Le Male Elixir">
+                <div class="content">
+                    <h4 class="product-tag">Luxo Invencível</h4>
+                    <p class="product-name">Le Male Elixir</p>
+                    <p class="impactant">"Quente, envolvente e perigosamente viciante."</p>
+                    <p class="product-description">É uma fragrância feita para quem quer marcar presença de verdade —
+                        sedutora, poderosa e impossível de ignorar. Ideal para noites, encontros e momentos em que você
+                        quer ser lembrado.</p>
+                    <button class="btn" data-product="Le Male Elixir">Saiba Mais</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="arrows">
+            <button class="left" aria-label="Anterior">
+                <svg class="arrow-btn" xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor"
+                    viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-4.5-.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z" />
+                </svg>
+            </button>
+            <button class="right" aria-label="Próximo">
+                <svg class="arrow-btn" xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor"
+                    viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z" />
+                </svg>
+            </button>
+        </div>
+
+        <div class="indicators">
+            <div class="number">01</div>
+            <ul>
+                <li class="active"></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- ===== PRODUTOS ===== -->
+    <section class="produtos-section" id="produtos">
+        <div class="section-head">
+            <span class="section-tag">Coleção Exclusiva</span>
+            <h2 class="section-title">Nossos <span class="accent">Perfumes</span></h2>
+            <p class="section-sub">Uma curadoria entre o misticismo árabe e a sofisticação dos importados.</p>
+        </div>
+
+        <!-- Tabs -->
+        <div class="produtos-tabs">
+            <button class="tab-btn active" data-tab="arabes">Perfumes Árabes</button>
+            <button class="tab-btn" data-tab="importados">Importados</button>
+        </div>
+
+        <!-- Árabes -->
+        <div class="produtos-panel active" data-panel="arabes">
+            <div class="produtos-grid">
+                <article class="produto-card">
+                    <div class="produto-img-wrap"><img src="logo2.png" alt="Asad Bourbon"></div>
+                    <span class="produto-badge">Árabe</span>
+                    <h3>Asad Bourbon</h3>
+                    <p class="produto-quote">"Intensidade que marca presença."</p>
+                    <p>Fragrância oriental doce com bourbon, canela e baunilha. Fixação prolongada.</p>
+                    <button class="btn-outline" data-product="Asad Bourbon">Saiba mais</button>
+                </article>
+                <article class="produto-card">
+                    <div class="produto-img-wrap"><img src="logo4.png" alt="Lattafa Khamrah"></div>
+                    <span class="produto-badge">Árabe</span>
+                    <h3>Lattafa Khamrah</h3>
+                    <p class="produto-quote">"Doce, especiado, hipnótico."</p>
+                    <p>Notas de tâmara, canela e benjoim. Um clássico moderno do oriente médio.</p>
+                    <button class="btn-outline" data-product="Lattafa Khamrah">Saiba mais</button>
+                </article>
+                <article class="produto-card">
+                    <div class="produto-img-wrap"><img src="logo5.png" alt="Hawas"></div>
+                    <span class="produto-badge">Árabe</span>
+                    <h3>Hawas</h3>
+                    <p class="produto-quote">"Frescor marinho com alma oriental."</p>
+                    <p>Aromático aquático com bergamota, cardamomo e âmbar cinza.</p>
+                    <button class="btn-outline" data-product="Hawas">Saiba mais</button>
+                </article>
+                <article class="produto-card">
+                    <div class="produto-img-wrap"><img src="logo6.png" alt="Yara"></div>
+                    <span class="produto-badge">Árabe</span>
+                    <h3>Yara</h3>
+                    <p class="produto-quote">"Suave, feminino e envolvente."</p>
+                    <p>Floral gourmand com baunilha, gardênia e âmbar. Sucesso entre as mulheres.</p>
+                    <button class="btn-outline" data-product="Yara">Saiba mais</button>
+                </article>
+            </div>
+        </div>
+
+        <!-- Importados -->
+        <div class="produtos-panel" data-panel="importados">
+            <div class="produtos-grid">
+                <article class="produto-card">
+                    <div class="produto-img-wrap"><img src="logo1.png" alt="">
+                        <span class="produto-badge importado">Importado</span>
+                        <h3>YSL Myself</h3>
+                        <p class="produto-quote">"Mais do que um perfume, uma assinatura."</p>
+                        <p>Amadeirado aromático com bergamota, lavanda e vetiver. Sofisticação francesa.</p>
+                        <button class="btn-outline" data-product="YSL Myself">Saiba mais</button>
+                </article>
+                <article class="produto-card">
+                    <div class="produto-img-wrap"><img src="logo3.png" alt="Le Male Elixir"></div>
+                    <span class="produto-badge importado">Importado</span>
+                    <h3>Le Male Elixir</h3>
+                    <p class="produto-quote">"Quente, envolvente e viciante."</p>
+                    <p>Aromático fougère com mel, lavanda e tabaco. Versão intensa do clássico.</p>
+                    <button class="btn-outline" data-product="Le Male Elixir">Saiba mais</button>
+                </article>
+                <article class="produto-card">
+                    <div class="produto-img-wrap"><img src="logo7.png" alt="Dior Sauvage"></div>
+                    <span class="produto-badge importado">Importado</span>
+                    <h3>Dior Sauvage</h3>
+                    <p class="produto-quote">"Selvagem, magnético, atemporal."</p>
+                    <p>Bergamota da Calábria, pimenta Sichuan e ambroxan. Ícone masculino mundial.</p>
+                    <button class="btn-outline" data-product="Dior Sauvage">Saiba mais</button>
+                </article>
+                <article class="produto-card">
+                    <div class="produto-img-wrap"><img src="logo8.png" alt="Bleu de Chanel"></div>
+                    <span class="produto-badge importado">Importado</span>
+                    <h3>Bleu de Chanel</h3>
+                    <p class="produto-quote">"Liberdade em forma de fragrância."</p>
+                    <p>Amadeirado aromático com cítricos, sândalo e cedro. Elegância sem esforço.</p>
+                    <button class="btn-outline" data-product="Bleu de Chanel">Saiba mais</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="contato-section" id="contato">
+        <div class="section-head">
+            <span class="section-tag">Fale conosco</span>
+            <h2 class="section-title">Entre em <span class="accent">Contato</span></h2>
+            <p class="section-sub">Tire dúvidas, faça pedidos ou solicite uma fragrância exclusiva.</p>
+        </div>
+
+        <div class="contato-wrap">
+            <div class="contato-info">
+                <div class="info-item">
+                    <span class="info-label">E-mail</span>
+                    <a href="rianfernandez.suporte@gmail.com">rianfernandez.suporte@gmail.com</a>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">WhatsApp</span>
+                    <a href="https://wa.me/5579999634526" target="_blank" rel="noopener">+55 (79) 999634526</a>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Horário</span>
+                    <span>Seg a Sáb · 10h às 20h</span>
+                </div>
+            </div>
+
+            <form class="contato-form" id="contatoForm" novalidate>
+                <div class="form-row">
+                    <input type="text" name="nome" placeholder="Seu nome" required>
+                </div>
+                <div class="form-row">
+                    <input type="email" name="email" placeholder="Seu e-mail" required>
+                </div>
+                <div class="form-row">
+                    <textarea name="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar mensagem</button>
+                <p class="form-status" id="formStatus"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© <span id="year"></span> Olimpo Perfumes. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
